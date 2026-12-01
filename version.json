@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "Initial public release: module with realtime client telemetry and emulator build.",
+  "version": "1.0.1",
+  "notes": "1.0.1: TP handler UAF fix, trampoline caps, no snapshot rooting, C-closure debug fix; debUNC 99% + CET 100%.",
   "files": [
     {
       "name": "Module.dll",
-      "sha256": "AA900850B3607BBBFAD73C9A368D4072B4E1E401730EC6CE1E519854F6B313DA",
-      "size": 4837888
+      "sha256": "3CB862B02F90DFA9C039F94E97F1A931DAE56438E0FF51B493ED1DA988E78ECD",
+      "size": 4968960
     },
     {
       "name": "RobloxPlayerBeta.dll",
