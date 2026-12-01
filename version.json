@@ -1,11 +1,11 @@
 {
   "version": "1.0.1",
-  "notes": "1.0.1: TP handler UAF fix, trampoline caps, no snapshot rooting, C-closure debug fix; debUNC 99% + CET 100%.",
+  "notes": "Paradox 1.0.1: performance, no-freeze getscripts, trampoline checkcaller, no fake/stub; CET 100% wUNC 100% debUNC 99%.",
   "files": [
     {
       "name": "Module.dll",
-      "sha256": "3CB862B02F90DFA9C039F94E97F1A931DAE56438E0FF51B493ED1DA988E78ECD",
-      "size": 4968960
+      "sha256": "E21176CFB420EFA16B228B9A9A2574788EE584FA15B21E879270994A12C2E74F",
+      "size": 4969472
     },
     {
       "name": "RobloxPlayerBeta.dll",
